@@ -1,16 +1,23 @@
-# la_vie
+La Vie 🌿 is a smart plant companion app built with Flutter. It empowers users to learn about plants, assess plant health through AI image scanning, participate in plant-related discussions, and track their personal plant care journey — all within a clean and scalable MVVM architecture.
 
-A new Flutter project.
+✨ Features
 
-## Getting Started
+🔐 User Authentication: Secure login and registration.
 
-This project is a starting point for a Flutter application.
+🏠 Home Dashboard: Central hub to manage and track your plants.
 
-A few resources to get you started if this is your first Flutter project:
+🌱 Plant Learning: Courses and interactive exams to enhance plant knowledge.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+📖 Plant Blog: Articles and tips for proper plant care.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+💬 Discussion Forums: Connect with other plant lovers, see all posts or your own.
+
+🤖 AI Plant Scanner: Diagnose plant health and watering needs instantly.
+
+🔎 Advanced Search: Quickly find plants, articles, or forum topics.
+
+🛒 Cart System: Manage plant-related purchases easily.
+
+🔔 Notifications: Stay updated with reminders and alerts.
+
+👤 User Profile Management: Personalize and manage your account.
